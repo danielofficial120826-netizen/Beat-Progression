@@ -1,0 +1,19 @@
+{
+  "name": "LiveStem Pad — Live Loop & Stem Launcher",
+  "short_name": "LiveStem Pad",
+  "description": "Remixlive-style phase-locked live performance loop & stem launcher PWA for worship and live keyboardists.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070c",
+  "theme_color": "#05070c",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
